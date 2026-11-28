@@ -135,7 +135,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .days { grid-template-columns: repeat(4, 1fr); } .crates { grid-template-columns: 1fr 1fr; } .crate:first-child { grid-row: auto; grid-column: 1 / -1; min-height: 300px; }
   .ingr { grid-template-columns: 1fr; } .owner .grid, .visit .grid { grid-template-columns: 1fr; gap: 30px; }
 }
-@media (max-width: 480px) { .crates { grid-template-columns: 1fr; } form.list .opts { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { body { overflow-x: clip; } .days { grid-template-columns: repeat(3, 1fr); } .day { min-width: 0; padding: 12px 6px; } .day span { font-size: 12px; overflow-wrap: anywhere; } .crates { grid-template-columns: 1fr; } form.list .opts { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .grass i { animation: none; } }
 </style>
 <style>body{margin:0}</style>
