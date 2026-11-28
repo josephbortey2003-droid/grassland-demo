@@ -29,7 +29,7 @@ a { color: inherit; }
     radial-gradient(1.5px 1.5px at 48% 22%, #fff, transparent), radial-gradient(1px 1px at 66% 12%, #fff, transparent),
     radial-gradient(2px 2px at 82% 26%, #fff, transparent), radial-gradient(1px 1px at 92% 6%, #fff, transparent),
     radial-gradient(1px 1px at 22% 34%, #fff, transparent), radial-gradient(1.5px 1.5px at 58% 38%, #fff, transparent); }
-.sunball { position: fixed; z-index: 0; width: 150px; height: 150px; border-radius: 50%; left: var(--sx, 10%); top: var(--sy, 40%);
+.sunball { position: fixed; z-index: 0; width: 120px; height: 120px; opacity: .85; border-radius: 50%; left: var(--sx, 10%); top: var(--sy, 40%);
   background: radial-gradient(circle, var(--sc, #ffd56a) 0 48%, transparent 70%); transform: translate(-50%, -50%); pointer-events: none; }
 .hills { position: fixed; left: 0; bottom: 0; width: 300vw; height: 46vh; z-index: 1; transform: translateX(calc(var(--t) * -60vw)); pointer-events: none; filter: brightness(calc(1 - var(--night, 0) * .6)); }
 .hills svg { width: 100%; height: 100%; display: block; }
@@ -93,12 +93,12 @@ h2 { font: 700 clamp(32px, 4.6vw, 58px)/1.02 var(--head); margin: 8px 0 14px; }
 .cloth li span { display: block; font-size: 15px; color: #4a4536; }
 
 /* stop 4: fence of reviews */
-.fence { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; align-items: end; margin-top: 10px; }
+.fence { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; align-items: stretch; margin-top: 26px; }
 .board { position: relative; background: linear-gradient(90deg, #b07a46, #c28c56 40%, #a8703e); color: #2a1a0c; padding: 46px 16px 22px; font: 500 16px/1.45 var(--sans);
   clip-path: polygon(0 18px, 50% 0, 100% 18px, 100% 100%, 0 100%); box-shadow: inset 0 0 0 2px rgba(0,0,0,.08);
   background-image: linear-gradient(90deg, #b07a46, #c28c56 40%, #a8703e), repeating-linear-gradient(0deg, rgba(0,0,0,.05) 0 1px, transparent 1px 9px); }
 .board::before { content: ""; position: absolute; left: 50%; top: 26px; width: 7px; height: 7px; border-radius: 50%; background: #3b2814; transform: translateX(-50%); }
-.board:nth-child(2) { min-height: 300px; } .board:nth-child(3) { min-height: 260px; }
+.board:nth-child(even) { transform: translateY(-14px); }
 .board small { display: block; margin-top: 12px; font: 700 10.5px var(--sans); letter-spacing: .16em; text-transform: uppercase; opacity: .7; }
 .tag { margin-top: 18px; max-width: 560px; background: #fff8e8; border-radius: 10px; padding: 14px 18px; position: relative; transform: rotate(-1deg); box-shadow: 0 14px 24px -16px rgba(0,0,0,.5); }
 .tag::before { content: ""; position: absolute; left: 22px; top: -20px; width: 2px; height: 22px; background: #6b4021; }
@@ -209,7 +209,7 @@ body .jb-credit { position: fixed !important; top: 10px !important; right: 10px 
   </div></section>
 
   <section class="stop s5" id="s5" aria-label="Find us"><div class="in">
-    <div class="window"><img src="img/front.jpg" alt="Grassland African Supermarket storefront with its green sign and blue awning" loading="lazy"></div>
+    <div class="window"><img src="img/dusk.jpg" alt="Grassland African Supermarket at dusk, lights on inside under the green sign" loading="lazy" style="object-position:50% 70%"></div>
     <div>
       <div class="time">9 PM · The lights are still on</div>
       <div class="roadsign"><b>4734 E MAIN ST</b><small>COLUMBUS (WHITEHALL), OH 43213</small></div>
@@ -252,7 +252,7 @@ body .jb-credit { position: fixed !important; top: 10px !important; right: 10px 
     R.setProperty('--s1', mix(SKY[i][0], SKY[i + 1][0], k)); R.setProperty('--s2', mix(SKY[i][1], SKY[i + 1][1], k));
     R.setProperty('--night', Math.max(0, (f - 3)).toFixed(3));
     // sun travels an arc: rises left, peaks at noon, sets right, then sinks out of view at night
-    R.setProperty('--sx', (8 + t * 84) + '%'); R.setProperty('--sy', (42 - Math.sin(Math.min(t / .78, 1) * Math.PI) * 30 + Math.max(0, f - 3) * 40) + '%');
+    R.setProperty('--sx', (56 + t * 38) + '%'); R.setProperty('--sy', (40 - Math.sin(Math.min(t / .78, 1) * Math.PI) * 26 + Math.max(0, f - 3) * 40) + '%');
     R.setProperty('--sc', f > 2.6 ? '#ff9a4a' : '#ffd56a');
     const cur = Math.round(f); dots.forEach((d, j) => d.classList.toggle('on', j === cur));
     document.getElementById('hint').style.opacity = t > .02 ? 0 : 1;
