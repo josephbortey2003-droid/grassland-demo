@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Grassland African Supermarket | A Taste of Home on E Main St · Columbus (Whitehall), OH</title>
+<meta name="description" content="Grassland African Supermarket, 4734 E Main St, Columbus OH 43213. African products, especially from Cameroon: fresh goat meat on Fresh Tuesday, smoked fish, greens, palm oil, frozen suya. 4.8 on Google. Call or WhatsApp 614-432-4711.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belanosima:wght@400;600;700&family=Epilogue:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<style>
+/* Grassland African Supermarket: brand from THEIR storefront (green sign with produce pictures, blue awning) and the name
+   itself; reviews say "especially from Cameroon" and "just like back home"; TikTok: "Fresh Tuesday" goat meat, palm oil,
+   water leaf, njama njama, ndakala/mukeke, Thompson fish. Structure (new): a living grassland sunrise hero (hills + swaying
+   grass) under their sign; the week as a calendar strip with Fresh Tuesday lit; "taste of home" finder by country with
+   only ingredients from their own posts/reviews; the owner's welcome; visit + WhatsApp list. Belanosima + Epilogue. */
+:root { --green: #1f6d35; --green-d: #123f20; --leaf: #5ea33b; --sky: #f7c98a; --sun: #ffb43c; --blue: #2f6fb8; --cream: #fbf6ea; --soil: #6b3f22;
+  --red: #d2382c; --ink: #1d2318; --mute: #5d6156; --head: "Belanosima", Georgia, serif; --sans: "Epilogue", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--head); font-weight: 700; letter-spacing: -.005em; }
+.kick { font: 700 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--red); }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 24px; border-radius: 999px; background: var(--green); color: #fff; text-decoration: none; font: 700 15.5px/1 var(--sans);
+  border: 2px solid var(--green); cursor: pointer; }
+.btn:hover { background: var(--green-d); }
+.btn.sun { background: var(--sun); border-color: var(--sun); color: var(--ink); }
+.btn.line { background: rgba(255,255,255,.85); color: var(--green-d); border-color: var(--green-d); }
+
+nav.top { position: sticky; top: 0; z-index: 30; background: var(--green-d); color: #fff; border-bottom: 5px solid var(--blue); }
+nav.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 12px; }
+.brand { text-decoration: none; display: flex; flex-direction: column; }
+.brand b { font: 700 22px/1 var(--head); letter-spacing: .04em; }
+.brand small { font: 700 10px/1 var(--sans); letter-spacing: .22em; color: #b9d8b4; margin-top: 4px; text-transform: uppercase; }
+.links { display: flex; gap: 24px; font: 500 15px var(--sans); }
+.links a { text-decoration: none; color: #e4f1e1; } .links a:hover { color: var(--sun); }
+.menu-btn { display: none; white-space: nowrap; background: var(--sun); color: var(--ink); border: 0; border-radius: 999px; padding: 10px 14px; font: 700 14px var(--sans); cursor: pointer; }
+.drawer { display: none; }
+
+/* HERO: grassland at sunrise; layers of hills, swaying grass, the sun rising */
+.hero { position: relative; overflow: hidden; min-height: 640px; color: var(--ink);
+  background: linear-gradient(180deg, #f9d9a6 0%, #fbe6c4 38%, #e9f0d3 60%, #cfe3b0 100%); }
+.sunball { position: absolute; left: 62%; top: 120px; width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, #ffd56a 0 50%, rgba(255,180,60,.0) 72%); }
+.hills { position: absolute; left: 0; right: 0; bottom: 0; height: 60%; }
+.hills svg { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; }
+.grass { position: absolute; left: 0; right: 0; bottom: 0; height: 90px; pointer-events: none; }
+.grass i { position: absolute; bottom: -4px; width: 3px; border-radius: 3px 3px 0 0; transform-origin: 50% 100%; background: var(--c); animation: sway var(--d) ease-in-out infinite alternate; }
+@keyframes sway { from { transform: rotate(calc(var(--a) * -1)); } to { transform: rotate(var(--a)); } }
+.hero .wrap { position: relative; z-index: 2; padding: 56px 0 170px; }
+.signboard { display: inline-block; background: var(--green); color: #fff; border: 5px solid #fff; border-radius: 8px; padding: 14px 26px 12px; box-shadow: 0 16px 30px -16px rgba(0,0,0,.5); }
+.signboard b { display: block; font: 700 clamp(34px, 5.6vw, 72px)/.95 var(--head); letter-spacing: .06em; }
+.signboard span { display: block; font: 700 clamp(12px, 1.5vw, 17px) var(--sans); letter-spacing: .3em; text-transform: uppercase; color: #ffe08a; margin-top: 6px; }
+.awning { height: 22px; max-width: 520px; margin-top: -3px; background: repeating-linear-gradient(90deg, var(--blue) 0 34px, #3f85d3 34px 68px); border-radius: 0 0 14px 14px; }
+.hero h1 { margin: 30px 0 10px; font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; max-width: 15em; }
+.hero h1 q { quotes: "“" "”"; color: var(--green-d); }
+.hero p { font-size: 18.5px; max-width: 31em; color: #3a3f32; margin: 0 0 24px; }
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.stars { margin-top: 18px; font-weight: 700; color: var(--green-d); }
+
+/* WEEK: a calendar strip on kraft with Fresh Tuesday lit */
+.week { position: relative; padding: 90px 0; background-color: #efe3c9;
+  background-image: repeating-linear-gradient(0deg, rgba(110,70,30,.06) 0 1px, transparent 1px 4px); }
+.week h2, .home h2, .owner h2, .visit h2 { margin: 12px 0 10px; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.04; }
+.week .lead { color: var(--mute); max-width: 34em; }
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin: 34px 0 30px; }
+.day { background: #fffaf0; border-radius: 14px; padding: 14px 10px; text-align: center; border: 2px solid #e0cfae; }
+.day b { display: block; font: 700 15px var(--sans); letter-spacing: .12em; color: var(--mute); }
+.day span { font-size: 13px; color: var(--mute); }
+.day.fresh { background: var(--red); border-color: var(--red); color: #fff; transform: translateY(-8px) rotate(-2deg); box-shadow: 0 18px 30px -16px rgba(0,0,0,.5); }
+.day.fresh b, .day.fresh span { color: #fff; }
+.crates { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 16px; }
+.crate { position: relative; border-radius: 16px; overflow: hidden; min-height: 260px; display: flex; align-items: flex-end; }
+.crate img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.crate .lbl { position: relative; margin: 14px; background: #fffaf0; border-radius: 10px; padding: 10px 14px; box-shadow: 0 8px 16px -8px rgba(0,0,0,.5); }
+.crate .lbl b { display: block; font: 700 19px var(--head); }
+.crate .lbl span { font-size: 13.5px; color: var(--mute); }
+.crate:first-child { grid-row: span 2; min-height: 540px; }
+
+/* HOME: taste-of-home finder on a woven raffia texture */
+.home { position: relative; padding: 90px 0; background-color: var(--green-d); color: #fff;
+  background-image: repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 8px, transparent 8px 16px), repeating-linear-gradient(-45deg, rgba(255,255,255,.04) 0 8px, transparent 8px 16px); }
+.home .kick { color: var(--sun); }
+.home .lead { color: #cfe3c9; max-width: 34em; }
+.flags { display: flex; gap: 10px; flex-wrap: wrap; margin: 28px 0; }
+.flags button { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.5); border-radius: 999px; padding: 10px 18px; font: 700 15px var(--sans); cursor: pointer; }
+.flags button.on { background: var(--sun); color: var(--ink); border-color: var(--sun); }
+.ingr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.ing { background: rgba(255,255,255,.08); border: 1.5px solid rgba(255,255,255,.22); border-radius: 18px; padding: 20px 22px; }
+.ing h3 { margin: 0 0 6px; font-size: 24px; color: var(--sun); }
+.ing p { margin: 0; color: #d9ead4; font-size: 15.5px; }
+.ing small { display: block; margin-top: 10px; font: 700 11.5px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: #9fc794; }
+.ing.hide { display: none; }
+
+/* OWNER: a warm welcome card on sunrise paper */
+.owner { padding: 90px 0; background: linear-gradient(180deg, #fff2d9, var(--cream));
+  background-image: radial-gradient(circle at 85% 20%, rgba(255,180,60,.25), transparent 40%); }
+.owner .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.welcome { background: #fff; border-radius: 24px; padding: 30px; box-shadow: 0 30px 50px -30px rgba(0,0,0,.4); position: relative; }
+.welcome::before { content: "“"; position: absolute; left: 22px; top: -30px; font: 700 110px/1 var(--head); color: var(--sun); }
+.welcome p { font: 400 20px/1.55 var(--sans); margin: 18px 0 14px; }
+.welcome b { font: 700 12px var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
+.reply { margin-top: 18px; background: var(--green); color: #fff; border-radius: 18px 18px 18px 4px; padding: 16px 18px; font-size: 16px; max-width: 90%; }
+.reply small { display: block; margin-top: 6px; font: 700 11px var(--sans); letter-spacing: .14em; text-transform: uppercase; color: #cfe3c9; }
+.quick { display: grid; gap: 14px; }
+.quick div { background: #fff; border-left: 6px solid var(--leaf); border-radius: 12px; padding: 16px 18px; box-shadow: 0 14px 26px -22px rgba(0,0,0,.45); }
+.quick div:nth-child(2) { border-left-color: var(--sun); } .quick div:nth-child(3) { border-left-color: var(--blue); }
+
+/* VISIT */
+.visit { padding: 90px 0; background-color: var(--blue); color: #fff;
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 34px, transparent 34px 68px); }
+.visit .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
+.visit .kick { color: var(--sun); }
+.visit dl { display: grid; gap: 14px; margin: 20px 0; }
+.visit dt { font: 700 12px var(--sans); letter-spacing: .2em; text-transform: uppercase; color: #ffe08a; }
+.visit dd { margin: 4px 0 0; color: #e6effa; }
+.visit dd a { text-decoration: none; border-bottom: 2px solid var(--sun); }
+.visit iframe { width: 100%; height: 220px; border: 0; border-radius: 16px; display: block; }
+form.list { background: var(--cream); color: var(--ink); border-radius: 22px; padding: 26px; display: grid; gap: 12px; box-shadow: 0 30px 50px -30px #000; }
+form.list h3 { margin: 0; font-size: 28px; }
+form.list label.c { display: flex; align-items: center; gap: 10px; font-size: 16px; }
+form.list label.c input { width: 18px; height: 18px; accent-color: var(--green); }
+form.list .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+form.list input[type=text], form.list textarea { font: 400 16px var(--sans); padding: 12px 14px; border-radius: 12px; border: 2px solid #e0cfae; background: #fff; width: 100%; }
+footer { background: var(--green-d); color: #b9d8b4; padding: 28px 0; font-size: 14.5px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+@media (max-width: 900px) {
+  .links, nav.top .btn { display: none; } .menu-btn { display: inline-block; }
+  .drawer.open { display: grid; position: fixed; inset: 69px 0 auto 0; z-index: 29; background: var(--green-d); padding: 8px 20px 18px; }
+  .drawer a { text-decoration: none; color: #fff; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.12); font: 700 20px var(--head); }
+  .sunball { left: 50%; top: 60px; width: 160px; height: 160px; }
+  .days { grid-template-columns: repeat(4, 1fr); } .crates { grid-template-columns: 1fr 1fr; } .crate:first-child { grid-row: auto; grid-column: 1 / -1; min-height: 300px; }
+  .ingr { grid-template-columns: 1fr; } .owner .grid, .visit .grid { grid-template-columns: 1fr; gap: 30px; }
+}
+@media (max-width: 480px) { .crates { grid-template-columns: 1fr; } form.list .opts { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .grass i { animation: none; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<nav class="top"><div class="wrap">
+  <a class="brand" href="#top"><b>GRASSLAND</b><small>African Supermarket · Columbus</small></a>
+  <div class="links"><a href="#week">Fresh this week</a><a href="#home">Taste of home</a><a href="#owner">Our welcome</a><a href="#visit">Visit</a></div>
+  <a class="btn sun" href="#visit">Send your list</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">☰ Menu</button>
+</div></nav>
+<div class="drawer" id="drawer"><a href="#week">Fresh this week</a><a href="#home">Taste of home</a><a href="#owner">Our welcome</a><a href="#visit">Visit</a></div>
+
+<header class="hero" id="top">
+  <div class="sunball" id="sun" aria-hidden="true"></div>
+  <div class="hills" aria-hidden="true">
+    <svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 220 C 240 150 420 210 640 170 C 860 130 1100 190 1440 140 L1440 400 L0 400Z" fill="#9cc56f"/>
+      <path d="M0 280 C 300 220 520 300 780 250 C 1040 200 1240 270 1440 230 L1440 400 L0 400Z" fill="#6fae4a"/>
+      <path d="M0 330 C 260 300 560 350 860 315 C 1120 285 1300 330 1440 310 L1440 400 L0 400Z" fill="#3f8a36"/></svg>
+  </div>
+  <div class="grass" id="grass" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="signboard"><b>GRASSLAND</b><span>African Supermarket</span></div>
+    <div class="awning" aria-hidden="true"></div>
+    <h1><q>Great place to shop just like back home.</q></h1>
+    <p>African products of every kind, especially from Cameroon: fresh goat meat on Fresh Tuesday, smoked fish, greens, palm oil and frozen suya, at 4734 E Main Street.</p>
+    <div class="ctas"><a class="btn" href="#week">What's fresh this week →</a><a class="btn line" href="#visit">Send your shopping list</a></div>
+    <div class="stars">★★★★★ 4.8 from 58 Google reviews</div>
+  </div>
+</header>
+
+<section class="week" id="week"><div class="wrap">
+  <div class="kick">Fresh this week</div>
+  <h2>Come on Fresh Tuesday</h2>
+  <p class="lead">Tuesday is when we post fresh goat meat. Follow our TikTok for what just arrived, or message us before you come.</p>
+  <div class="days" id="days">
+    <div class="day"><b>MON</b><span>African groceries</span></div>
+    <div class="day fresh"><b>TUE</b><span>Fresh goat meat</span></div>
+    <div class="day"><b>WED</b><span>African groceries</span></div>
+    <div class="day"><b>THU</b><span>African groceries</span></div>
+    <div class="day"><b>FRI</b><span>African groceries</span></div>
+    <div class="day"><b>SAT</b><span>African groceries</span></div>
+    <div class="day"><b>SUN</b><span>Message for hours</span></div>
+  </div>
+  <div class="crates">
+    <div class="crate"><img src="img/produce.jpg" alt="Crates of plantains, bananas, yams and peppers" loading="lazy"><div class="lbl"><b>Fresh produce</b><span>Plantains, yams and hot peppers</span></div></div>
+    <div class="crate"><img src="img/smokedfish.jpg" alt="Smoked fish" loading="lazy"><div class="lbl"><b>Smoked fish</b><span>From home</span></div></div>
+    <div class="crate"><img src="img/greens.jpg" alt="Bags of fresh greens" loading="lazy"><div class="lbl"><b>Greens</b><span>Bagged and fresh</span></div></div>
+    <div class="crate"><img src="img/palmoil.jpg" alt="Shelves of palm oil" loading="lazy"><div class="lbl"><b>Palm oil</b><span>On the shelf</span></div></div>
+    <div class="crate"><img src="img/freezer.jpg" alt="Freezers of frozen foods" loading="lazy"><div class="lbl"><b>Frozen foods</b><span>Including the frozen suya</span></div></div>
+  </div>
+</div></section>
+
+<section class="home" id="home"><div class="wrap">
+  <div class="kick">Taste of home</div>
+  <h2>Find what you grew up with</h2>
+  <p class="lead">A few of the ingredients we've shown on TikTok or customers mention in reviews. Ask on WhatsApp for anything else.</p>
+  <div class="flags" id="flags"><button class="on" data-f="all">All</button><button data-f="cm">🇨🇲 Cameroon</button><button data-f="cd">🇨🇩 Congo &amp; Great Lakes</button><button data-f="wa">🌍 West Africa</button></div>
+  <div class="ingr">
+    <div class="ing" data-f="cm"><h3>Njama njama</h3><p>Huckleberry leaves, for the Cameroonian classic.</p><small>From our TikTok</small></div>
+    <div class="ing" data-f="cm"><h3>Ekwang ingredients</h3><p>Customers mention finding what they need for ekwang.</p><small>From our reviews</small></div>
+    <div class="ing" data-f="cm wa"><h3>Water leaf</h3><p>Fresh water leaf for soups and stews.</p><small>From our TikTok</small></div>
+    <div class="ing" data-f="cd"><h3>Ndakala &amp; mukeke</h3><p>Small dried fish, asked for by name.</p><small>From our TikTok</small></div>
+    <div class="ing" data-f="wa cm cd"><h3>Fresh goat meat</h3><p>Every Fresh Tuesday.</p><small>From our TikTok</small></div>
+    <div class="ing" data-f="wa"><h3>Mackerel &amp; Thompson fish</h3><p>By the box. Call for today's price.</p><small>From our TikTok</small></div>
+    <div class="ing" data-f="wa cm cd"><h3>Palm oil</h3><p>Red palm oil on the shelf.</p><small>From our TikTok</small></div>
+    <div class="ing" data-f="wa cm"><h3>Frozen suya</h3><p>"You just microwave it and it is ready to enjoy."</p><small>From our reviews</small></div>
+    <div class="ing" data-f="wa cm cd"><h3>Yams &amp; plantains</h3><p>Fresh in the crates by the door.</p><small>From our photos</small></div>
+  </div>
+</div></section>
+
+<section class="owner" id="owner"><div class="wrap grid">
+  <div>
+    <div class="kick">Our welcome</div>
+    <h2>"You instantly feel at home"</h2>
+    <div class="welcome"><p>Grassland African Supermarket is hands down one of the best spots in Columbus. The owner is incredibly kind, funny, generous, and so welcoming that you instantly feel at home.</p><b>Google review</b>
+      <div class="reply">Thank you for shopping at Grassland African supermarket today, we love you and and ready to have you always with our special treatment.<small>Reply from the owner</small></div></div>
+  </div>
+  <div class="quick">
+    <div>"This store has EVERYTHING you need. The owner is super nice and accommodating."<br><b style="font-size:12px;letter-spacing:.14em;color:var(--mute)">GOOGLE REVIEW</b></div>
+    <div>"Great store, fairly priced. Owner is very kind and hospitable. Fresh products, fresh meats."<br><b style="font-size:12px;letter-spacing:.14em;color:var(--mute)">GOOGLE REVIEW</b></div>
+    <div>"The store has a huge variety of African products, especially from Cameroon."<br><b style="font-size:12px;letter-spacing:.14em;color:var(--mute)">GOOGLE REVIEW</b></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap grid">
+  <div>
+    <div class="kick">Visit</div>
+    <h2>4734 E Main Street</h2>
+    <dl>
+      <div><dt>Address</dt><dd>4734 E Main St, Columbus (Whitehall), OH 43213</dd></div>
+      <div><dt>Call / WhatsApp</dt><dd><a href="https://wa.me/16144324711" target="_blank" rel="noopener">614-432-4711</a></dd></div>
+      <div><dt>Hours</dt><dd>Opens 8 AM · message to confirm today's hours</dd></div>
+    </dl>
+    <iframe loading="lazy" title="Map: Grassland African Supermarket" src="https://www.google.com/maps?q=39.9558652,-82.8718504&z=16&output=embed"></iframe>
+  </div>
+  <form class="list" id="list">
+    <h3>My shopping list</h3>
+    <div class="opts">
+      <label class="c"><input type="checkbox" value="Fresh goat meat">Fresh goat meat</label><label class="c"><input type="checkbox" value="Njama njama">Njama njama</label>
+      <label class="c"><input type="checkbox" value="Water leaf">Water leaf</label><label class="c"><input type="checkbox" value="Smoked fish">Smoked fish</label>
+      <label class="c"><input type="checkbox" value="Palm oil">Palm oil</label><label class="c"><input type="checkbox" value="Frozen suya">Frozen suya</label>
+      <label class="c"><input type="checkbox" value="Mackerel / Thompson fish box">Fish box</label><label class="c"><input type="checkbox" value="Yams & plantains">Yams &amp; plantains</label>
+    </div>
+    <textarea name="other" rows="2" placeholder="Anything else?"></textarea>
+    <input type="text" name="n" placeholder="Your name" required>
+    <button class="btn" type="submit" style="justify-content:center">Send on WhatsApp →</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><div>© Grassland African Supermarket · Columbus, OH</div><div>4734 E Main St · 614-432-4711</div></div></footer>
+
+<script>
+(function () {
+  const WA = '16144324711', $ = id => document.getElementById(id);
+  const mb = $('menuBtn'), dr = $('drawer');
+  mb.addEventListener('click', () => { const o = dr.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  dr.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { dr.classList.remove('open'); mb.setAttribute('aria-expanded', false); }));
+  // grass blades across the bottom of the hero
+  const G = $('grass'), cols = ['#2f7a2c', '#3f8a36', '#5ea33b', '#7fbf4f', '#2a6a28'], n = innerWidth < 700 ? 90 : 220;
+  for (let i = 0; i < n; i++) { const b = document.createElement('i');
+    b.style.cssText = `left:${(i / n) * 100 + Math.random() * .6}%;height:${30 + Math.random() * 60}px;--c:${cols[i % cols.length]};--a:${3 + Math.random() * 6}deg;--d:${1.6 + Math.random() * 2.4}s;animation-delay:${-Math.random() * 3}s`;
+    G.appendChild(b); }
+  // mark today in the week strip
+  const today = (new Date().getDay() + 6) % 7; $('days').children[today].style.outline = '3px solid #2f6fb8';
+  $('flags').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    $('flags').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('.ing').forEach(x => x.classList.toggle('hide', b.dataset.f !== 'all' && !x.dataset.f.split(' ').includes(b.dataset.f))); });
+  $('list').addEventListener('submit', e => {
+    e.preventDefault(); const f = e.target;
+    const items = [...f.querySelectorAll('input[type=checkbox]:checked')].map(i => '- ' + i.value);
+    if (f.other.value.trim()) items.push('- ' + f.other.value.trim());
+    window.open(`https://wa.me/${WA}?text=` + encodeURIComponent(`Hello Grassland! Do you have these today?\n${items.join('\n') || '- (my list)'}\nName: ${f.n.value}`), '_blank');
+  });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  if (!window.gsap) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+    // the sun rises over the grassland, then the sign drops in under it
+    gsap.from('#sun', { y: 220, scale: .7, duration: 2.2, ease: 'power2.out' });
+    gsap.from('.signboard', { y: -40, rotate: -3, opacity: 0, duration: .9, ease: 'back.out(1.6)', delay: .4 });
+    gsap.from('.awning', { scaleX: 0, transformOrigin: 'left', duration: .7, delay: .9 });
+    gsap.from('.hero h1, .hero p, .ctas, .stars', { y: 20, opacity: 0, duration: .6, stagger: .1, delay: 1.1 });
+    gsap.from('.day', { y: 30, opacity: 0, duration: .5, stagger: .07, scrollTrigger: { trigger: '.days', start: 'top 85%', once: true } });
+    gsap.from('.crate', { scale: .92, opacity: 0, duration: .6, stagger: .1, scrollTrigger: { trigger: '.crates', start: 'top 85%', once: true } });
+    gsap.from('.ing', { y: 24, opacity: 0, duration: .5, stagger: .06, scrollTrigger: { trigger: '.ingr', start: 'top 85%', once: true } });
+    gsap.from('.welcome, .quick div', { y: 30, opacity: 0, duration: .6, stagger: .12, scrollTrigger: { trigger: '.owner', start: 'top 75%', once: true } });
+  });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/grassland-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
